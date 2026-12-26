@@ -36,6 +36,27 @@ settings and progress. See the [development specification](docs/DEVELOPMENT_SPEC
 **Prerequisites:** Python 3.11+ and Node.js 22+ with npm. Internet access is needed
 for dependency installation only; the installed application works locally.
 
+### Install Node.js on Windows
+
+Node.js is separate from Python and includes npm, which is needed to install and
+run the frontend. If `node` and `npm` are not recognized in PowerShell:
+
+1. Download the **Windows Installer (.msi)** for the **LTS** release from
+   [nodejs.org/en/download](https://nodejs.org/en/download).
+2. Run the installer with the default options. Make sure the Node.js option to
+   add it to `PATH` remains enabled.
+3. Close and reopen PowerShell so it picks up the updated `PATH`, then verify:
+
+   ```powershell
+   node --version
+   npm --version
+   ```
+
+If those commands still aren't recognized, restart Windows and check again.
+You do not need to activate the Python virtual environment in the frontend
+terminal.
+
+
 From the repository root, set up the backend:
 
 ```bash
