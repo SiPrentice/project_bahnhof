@@ -27,21 +27,67 @@ Build an approachable learning experience for exploring:
 
 ## Status
 
-This project is in the early setup stage. Core features and the application
-stack are still to be defined.
+The local-first MVP includes a browser dashboard, reusable vocabulary flashcards
+for German and French (12 cards each), and SQLite-backed learning sessions,
+settings and progress. See the [development specification](docs/DEVELOPMENT_SPEC.md).
 
 ## Getting started
 
-The repository does not currently contain an application entry point or
-defined runtime dependencies.
+**Prerequisites:** Python 3.11+ and Node.js 22+ with npm. Internet access is needed
+for dependency installation only; the installed application works locally.
 
-Once the implementation is added, this section will include:
+From the repository root, set up the backend:
 
-1. Prerequisites
-2. Installation instructions
-3. Development commands
-4. Test commands
-5. Configuration or environment variables
+```bash
+python -m venv .venv
+# macOS / Linux
+source .venv/bin/activate
+# Windows PowerShell instead: .venv\Scripts\Activate.ps1
+python -m pip install -r backend/requirements.txt
+python -m uvicorn backend.main:create_app --factory --host 127.0.0.1 --port 8000
+```
+
+In a second terminal, start the frontend:
+
+```bash
+cd frontend
+npm ci
+npm run dev
+```
+
+Open **http://127.0.0.1:5173**. The backend OpenAPI documentation is available
+at http://127.0.0.1:8000/docs. Both processes must remain running. Stop them
+with Ctrl+C; restarting them retains your progress.
+
+To run a production frontend build locally (with the backend still running):
+
+```bash
+cd frontend
+npm run build
+npm run preview
+```
+
+### Tests
+
+From the repository root with the Python environment activated:
+
+```bash
+python -m pytest -q
+cd frontend
+npm test
+npm run build
+```
+
+### Local data and architecture
+
+The backend creates `data/bahnhof.sqlite3` automatically. The database is
+ignored by Git; use Settings to export or restore a JSON backup. Restore
+replaces local settings and learning results after validation. Set the
+`BAHNHOF_DB` environment variable before starting the backend to choose a
+different database file.
+
+See [architecture and extension guide](docs/ARCHITECTURE.md) for adding
+modules and languages, the content format and API contracts.
 
 ## Planned features
 

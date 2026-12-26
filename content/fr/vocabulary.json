@@ -1,0 +1,86 @@
+[
+  {
+    "id": "fr-station",
+    "language": "fr",
+    "reference": "en",
+    "prompt": "la gare",
+    "translation": "railway station"
+  },
+  {
+    "id": "fr-train",
+    "language": "fr",
+    "reference": "en",
+    "prompt": "le train",
+    "translation": "train"
+  },
+  {
+    "id": "fr-house",
+    "language": "fr",
+    "reference": "en",
+    "prompt": "la maison",
+    "translation": "house"
+  },
+  {
+    "id": "fr-water",
+    "language": "fr",
+    "reference": "en",
+    "prompt": "l’eau",
+    "translation": "water"
+  },
+  {
+    "id": "fr-learn",
+    "language": "fr",
+    "reference": "en",
+    "prompt": "apprendre",
+    "translation": "to learn"
+  },
+  {
+    "id": "fr-book",
+    "language": "fr",
+    "reference": "en",
+    "prompt": "le livre",
+    "translation": "book"
+  },
+  {
+    "id": "fr-apple",
+    "language": "fr",
+    "reference": "en",
+    "prompt": "la pomme",
+    "translation": "apple"
+  },
+  {
+    "id": "fr-door",
+    "language": "fr",
+    "reference": "en",
+    "prompt": "la porte",
+    "translation": "door"
+  },
+  {
+    "id": "fr-friend",
+    "language": "fr",
+    "reference": "en",
+    "prompt": "l’ami",
+    "translation": "friend"
+  },
+  {
+    "id": "fr-morning",
+    "language": "fr",
+    "reference": "en",
+    "prompt": "bonjour",
+    "translation": "good morning"
+  },
+  {
+    "id": "fr-city",
+    "language": "fr",
+    "reference": "en",
+    "prompt": "la ville",
+    "translation": "city"
+  },
+  {
+    "id": "fr-question",
+    "language": "fr",
+    "reference": "en",
+    "prompt": "la question",
+    "translation": "question"
+  }
+]

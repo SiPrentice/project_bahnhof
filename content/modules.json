@@ -1,0 +1,3 @@
+[
+  {"id":"flashcards","name":"Vocabulary flashcards","description":"Learn everyday words and practise recalling their meanings.","version":"0.1.0","icon":"cards","requiredContentTypes":["vocabulary"],"route":"modules/flashcards"}
+]
