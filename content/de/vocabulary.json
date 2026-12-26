@@ -1,0 +1,86 @@
+[
+  {
+    "id": "de-station",
+    "language": "de",
+    "reference": "en",
+    "prompt": "der Bahnhof",
+    "translation": "railway station"
+  },
+  {
+    "id": "de-train",
+    "language": "de",
+    "reference": "en",
+    "prompt": "der Zug",
+    "translation": "train"
+  },
+  {
+    "id": "de-house",
+    "language": "de",
+    "reference": "en",
+    "prompt": "das Haus",
+    "translation": "house"
+  },
+  {
+    "id": "de-water",
+    "language": "de",
+    "reference": "en",
+    "prompt": "das Wasser",
+    "translation": "water"
+  },
+  {
+    "id": "de-learn",
+    "language": "de",
+    "reference": "en",
+    "prompt": "lernen",
+    "translation": "to learn"
+  },
+  {
+    "id": "de-book",
+    "language": "de",
+    "reference": "en",
+    "prompt": "das Buch",
+    "translation": "book"
+  },
+  {
+    "id": "de-apple",
+    "language": "de",
+    "reference": "en",
+    "prompt": "der Apfel",
+    "translation": "apple"
+  },
+  {
+    "id": "de-door",
+    "language": "de",
+    "reference": "en",
+    "prompt": "die Tür",
+    "translation": "door"
+  },
+  {
+    "id": "de-friend",
+    "language": "de",
+    "reference": "en",
+    "prompt": "der Freund",
+    "translation": "friend"
+  },
+  {
+    "id": "de-morning",
+    "language": "de",
+    "reference": "en",
+    "prompt": "guten Morgen",
+    "translation": "good morning"
+  },
+  {
+    "id": "de-city",
+    "language": "de",
+    "reference": "en",
+    "prompt": "die Stadt",
+    "translation": "city"
+  },
+  {
+    "id": "de-question",
+    "language": "de",
+    "reference": "en",
+    "prompt": "die Frage",
+    "translation": "question"
+  }
+]
