@@ -7,7 +7,7 @@ export function shuffled<T>(items:T[], random=Math.random):T[] {
   for(let i=copy.length-1;i>0;i--){ const j=Math.floor(random()*(i+1)); [copy[i],copy[j]]=[copy[j],copy[i]] }
   return copy
 }
-export function Flashcards({manifest,preferences,language,onProgress}:ModuleProps) {
+export function Flashcards({manifest,preferences,language,topicId,topicTitle,onProgress}:ModuleProps) {
   const [cards,setCards]=useState<Card[]|null>(null), [deck,setDeck]=useState<Card[]>([])
   const [order,setOrder]=useState(preferences.order), [session,setSession]=useState('')
   const [index,setIndex]=useState(0), [revealed,setRevealed]=useState(false), [missed,setMissed]=useState<Card[]>([])
@@ -16,9 +16,9 @@ export function Flashcards({manifest,preferences,language,onProgress}:ModuleProp
   const lock=useRef(false), cardButton=useRef<HTMLButtonElement>(null)
   useEffect(()=>{
     let alive=true; setCards(null); setError('')
-    api.content('vocabulary',preferences).then(data=>{if(alive)setCards(data)}).catch(e=>{if(alive)setError(errorMessage(e))})
+    api.content('vocabulary',preferences,topicId).then(data=>{if(alive)setCards(data)}).catch(e=>{if(alive)setError(errorMessage(e))})
     return ()=>{alive=false}
-  },[preferences.language,preferences.reference,attempt])
+  },[preferences.language,preferences.reference,topicId,attempt])
   useEffect(()=>{ if(session && index<deck.length) cardButton.current?.focus() },[session,index,deck.length])
   async function perform(fn:()=>Promise<void>) {
     if(lock.current)return
@@ -28,7 +28,7 @@ export function Flashcards({manifest,preferences,language,onProgress}:ModuleProp
   function start(items:Card[]) {
     void perform(async()=>{
       const next=order==='shuffled'?shuffled(items):[...items]
-      const result=await api.start(preferences,manifest.id,next.map(c=>c.id))
+      const result=await api.start(preferences,manifest.id,next.map(c=>c.id),topicId)
       setDeck(next);setSession(result.id);setIndex(0);setMissed([]);setRevealed(false);setCompleted(false)
     })
   }
@@ -47,7 +47,7 @@ export function Flashcards({manifest,preferences,language,onProgress}:ModuleProp
   const errorBox=error&&<p role="alert" className="error">{error}</p>
   return <section className="practice">
     <a className="back" href="#modules">← All modules</a>
-    <div className="eyebrow">{language.name} / Vocabulary</div>
+    <div className="eyebrow">{language.name} / {topicTitle??'Vocabulary'}</div>
     <h1>Flashcards</h1>
     {errorBox}
     {cards===null ? (error?<button onClick={()=>setAttempt(n=>n+1)}>Retry loading</button>:<p role="status">Loading vocabulary…</p>) :
@@ -66,9 +66,12 @@ export function Flashcards({manifest,preferences,language,onProgress}:ModuleProp
         <button ref={cardButton} className="flashcard" onClick={()=>setRevealed(v=>!v)} disabled={busy} aria-label={revealed?'Show word':'Reveal translation'}>
           <span className="eyebrow">{revealed?preferences.reference.toUpperCase():language.nativeName}</span>
           <strong lang={revealed?preferences.reference:language.code}>{revealed?deck[index].translation:deck[index].prompt}</strong>
+          {revealed&&deck[index].plural&&<span className="muted">Plural: <span lang={language.code}>{deck[index].plural}</span></span>}
+          {revealed&&deck[index].example&&<span className="example"><span lang={language.code}>{deck[index].example}</span><span className="muted">{deck[index].exampleTranslation}</span></span>}
           <span className="muted">{revealed?'Show word ↻':'Reveal translation ↻'}</span>
         </button>
         <div className="actions"><button disabled={!revealed||busy} onClick={()=>answer(false)}>Still learning</button><button className="primary" disabled={!revealed||busy} onClick={()=>answer(true)}>I know this</button></div>
       </>}
   </section>
 }
+

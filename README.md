@@ -28,8 +28,9 @@ Build an approachable learning experience for exploring:
 ## Status
 
 The local-first MVP includes a browser dashboard, reusable vocabulary flashcards
-for German and French (12 cards each), and SQLite-backed learning sessions,
-settings and progress. See the [development specification](docs/DEVELOPMENT_SPEC.md).
+for German and French, and SQLite-backed learning sessions, settings and progress.
+German has six everyday topics with 20 cards each. See the
+[development specification](docs/DEVELOPMENT_SPEC.md).
 
 ## Getting started
 
@@ -131,3 +132,4 @@ present.
 ## License
 
 No license has been selected yet.
+

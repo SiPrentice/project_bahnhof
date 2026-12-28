@@ -1,0 +1,209 @@
+[
+  {
+    "id": "de-daily-routine-01",
+    "language": "de",
+    "reference": "en",
+    "topic": "daily-routine",
+    "prompt": "der Morgen",
+    "translation": "morning",
+    "example": "Am Morgen trinke ich Kaffee.",
+    "exampleTranslation": "I drink coffee in the morning.",
+    "plural": "die Morgen"
+  },
+  {
+    "id": "de-daily-routine-02",
+    "language": "de",
+    "reference": "en",
+    "topic": "daily-routine",
+    "prompt": "der Abend",
+    "translation": "evening",
+    "example": "Am Abend lese ich ein Buch.",
+    "exampleTranslation": "I read a book in the evening.",
+    "plural": "die Abende"
+  },
+  {
+    "id": "de-daily-routine-03",
+    "language": "de",
+    "reference": "en",
+    "topic": "daily-routine",
+    "prompt": "die Uhr",
+    "translation": "clock / o’clock",
+    "example": "Wie spät ist es? Es ist drei Uhr.",
+    "exampleTranslation": "What time is it? It’s three o’clock.",
+    "plural": "die Uhren"
+  },
+  {
+    "id": "de-daily-routine-04",
+    "language": "de",
+    "reference": "en",
+    "topic": "daily-routine",
+    "prompt": "die Minute",
+    "translation": "minute",
+    "example": "Der Bus kommt in fünf Minuten.",
+    "exampleTranslation": "The bus arrives in five minutes.",
+    "plural": "die Minuten"
+  },
+  {
+    "id": "de-daily-routine-05",
+    "language": "de",
+    "reference": "en",
+    "topic": "daily-routine",
+    "prompt": "die Stunde",
+    "translation": "hour",
+    "example": "Der Kurs dauert eine Stunde.",
+    "exampleTranslation": "The class lasts one hour.",
+    "plural": "die Stunden"
+  },
+  {
+    "id": "de-daily-routine-06",
+    "language": "de",
+    "reference": "en",
+    "topic": "daily-routine",
+    "prompt": "der Termin",
+    "translation": "appointment",
+    "example": "Ich habe morgen einen Termin.",
+    "exampleTranslation": "I have an appointment tomorrow.",
+    "plural": "die Termine"
+  },
+  {
+    "id": "de-daily-routine-07",
+    "language": "de",
+    "reference": "en",
+    "topic": "daily-routine",
+    "prompt": "das Frühstück",
+    "translation": "breakfast",
+    "example": "Um sieben Uhr gibt es Frühstück.",
+    "exampleTranslation": "Breakfast is at seven o’clock.",
+    "plural": "die Frühstücke"
+  },
+  {
+    "id": "de-daily-routine-08",
+    "language": "de",
+    "reference": "en",
+    "topic": "daily-routine",
+    "prompt": "aufstehen",
+    "translation": "to get up",
+    "example": "Ich stehe jeden Tag um sieben auf.",
+    "exampleTranslation": "I get up at seven every day."
+  },
+  {
+    "id": "de-daily-routine-09",
+    "language": "de",
+    "reference": "en",
+    "topic": "daily-routine",
+    "prompt": "frühstücken",
+    "translation": "to have breakfast",
+    "example": "Wir frühstücken zusammen.",
+    "exampleTranslation": "We have breakfast together."
+  },
+  {
+    "id": "de-daily-routine-10",
+    "language": "de",
+    "reference": "en",
+    "topic": "daily-routine",
+    "prompt": "arbeiten",
+    "translation": "to work",
+    "example": "Ich arbeite heute von zu Hause.",
+    "exampleTranslation": "I’m working from home today."
+  },
+  {
+    "id": "de-daily-routine-11",
+    "language": "de",
+    "reference": "en",
+    "topic": "daily-routine",
+    "prompt": "lernen",
+    "translation": "to study / learn",
+    "example": "Am Abend lerne ich Deutsch.",
+    "exampleTranslation": "I study German in the evening."
+  },
+  {
+    "id": "de-daily-routine-12",
+    "language": "de",
+    "reference": "en",
+    "topic": "daily-routine",
+    "prompt": "einkaufen",
+    "translation": "to shop",
+    "example": "Nach der Arbeit gehe ich einkaufen.",
+    "exampleTranslation": "I go shopping after work."
+  },
+  {
+    "id": "de-daily-routine-13",
+    "language": "de",
+    "reference": "en",
+    "topic": "daily-routine",
+    "prompt": "nach Hause gehen",
+    "translation": "to go home",
+    "example": "Um fünf gehe ich nach Hause.",
+    "exampleTranslation": "I go home at five."
+  },
+  {
+    "id": "de-daily-routine-14",
+    "language": "de",
+    "reference": "en",
+    "topic": "daily-routine",
+    "prompt": "heute",
+    "translation": "today",
+    "example": "Heute habe ich viel zu tun.",
+    "exampleTranslation": "I have a lot to do today."
+  },
+  {
+    "id": "de-daily-routine-15",
+    "language": "de",
+    "reference": "en",
+    "topic": "daily-routine",
+    "prompt": "morgen",
+    "translation": "tomorrow",
+    "example": "Morgen beginnt mein Kurs um neun.",
+    "exampleTranslation": "My class starts at nine tomorrow."
+  },
+  {
+    "id": "de-daily-routine-16",
+    "language": "de",
+    "reference": "en",
+    "topic": "daily-routine",
+    "prompt": "gestern",
+    "translation": "yesterday",
+    "example": "Gestern war ich im Büro.",
+    "exampleTranslation": "I was at the office yesterday."
+  },
+  {
+    "id": "de-daily-routine-17",
+    "language": "de",
+    "reference": "en",
+    "topic": "daily-routine",
+    "prompt": "pünktlich",
+    "translation": "on time",
+    "example": "Der Zug ist pünktlich.",
+    "exampleTranslation": "The train is on time."
+  },
+  {
+    "id": "de-daily-routine-18",
+    "language": "de",
+    "reference": "en",
+    "topic": "daily-routine",
+    "prompt": "zu spät",
+    "translation": "too late",
+    "example": "Entschuldigung, ich bin zu spät.",
+    "exampleTranslation": "Sorry, I’m late."
+  },
+  {
+    "id": "de-daily-routine-19",
+    "language": "de",
+    "reference": "en",
+    "topic": "daily-routine",
+    "prompt": "Wie spät ist es?",
+    "translation": "What time is it?",
+    "example": "Entschuldigung, wie spät ist es?",
+    "exampleTranslation": "Excuse me, what time is it?"
+  },
+  {
+    "id": "de-daily-routine-20",
+    "language": "de",
+    "reference": "en",
+    "topic": "daily-routine",
+    "prompt": "Wann hast du Zeit?",
+    "translation": "When are you free?",
+    "example": "Wann hast du morgen Zeit?",
+    "exampleTranslation": "When are you free tomorrow?"
+  }
+]

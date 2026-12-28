@@ -1,0 +1,212 @@
+[
+  {
+    "id": "de-shopping-01",
+    "language": "de",
+    "reference": "en",
+    "topic": "shopping",
+    "prompt": "der Preis",
+    "translation": "price",
+    "example": "Was ist der Preis für diese Jacke?",
+    "exampleTranslation": "What is the price of this jacket?",
+    "plural": "die Preise"
+  },
+  {
+    "id": "de-shopping-02",
+    "language": "de",
+    "reference": "en",
+    "topic": "shopping",
+    "prompt": "die Größe",
+    "translation": "size",
+    "example": "Haben Sie das in Größe M?",
+    "exampleTranslation": "Do you have this in size M?",
+    "plural": "die Größen"
+  },
+  {
+    "id": "de-shopping-03",
+    "language": "de",
+    "reference": "en",
+    "topic": "shopping",
+    "prompt": "die Farbe",
+    "translation": "colour",
+    "example": "Gibt es die Tasche auch in einer anderen Farbe?",
+    "exampleTranslation": "Does the bag come in another colour?",
+    "plural": "die Farben"
+  },
+  {
+    "id": "de-shopping-04",
+    "language": "de",
+    "reference": "en",
+    "topic": "shopping",
+    "prompt": "die Kasse",
+    "translation": "checkout",
+    "example": "Sie können an der Kasse bezahlen.",
+    "exampleTranslation": "You can pay at the checkout.",
+    "plural": "die Kassen"
+  },
+  {
+    "id": "de-shopping-05",
+    "language": "de",
+    "reference": "en",
+    "topic": "shopping",
+    "prompt": "das Geschäft",
+    "translation": "shop",
+    "example": "Das Geschäft schließt um sechs.",
+    "exampleTranslation": "The shop closes at six.",
+    "plural": "die Geschäfte"
+  },
+  {
+    "id": "de-shopping-06",
+    "language": "de",
+    "reference": "en",
+    "topic": "shopping",
+    "prompt": "die Rechnung",
+    "translation": "bill / receipt",
+    "example": "Kann ich bitte die Rechnung haben?",
+    "exampleTranslation": "Could I have the receipt, please?",
+    "plural": "die Rechnungen"
+  },
+  {
+    "id": "de-shopping-07",
+    "language": "de",
+    "reference": "en",
+    "topic": "shopping",
+    "prompt": "das Bargeld",
+    "translation": "cash",
+    "example": "Ich habe leider kein Bargeld dabei.",
+    "exampleTranslation": "Unfortunately, I don’t have any cash with me."
+  },
+  {
+    "id": "de-shopping-08",
+    "language": "de",
+    "reference": "en",
+    "topic": "shopping",
+    "prompt": "die Karte",
+    "translation": "card",
+    "example": "Kann ich mit Karte zahlen?",
+    "exampleTranslation": "Can I pay by card?",
+    "plural": "die Karten"
+  },
+  {
+    "id": "de-shopping-09",
+    "language": "de",
+    "reference": "en",
+    "topic": "shopping",
+    "prompt": "der Einkaufswagen",
+    "translation": "shopping cart",
+    "example": "Der Einkaufswagen steht am Eingang.",
+    "exampleTranslation": "The shopping cart is by the entrance.",
+    "plural": "die Einkaufswagen"
+  },
+  {
+    "id": "de-shopping-10",
+    "language": "de",
+    "reference": "en",
+    "topic": "shopping",
+    "prompt": "die Tüte",
+    "translation": "bag",
+    "example": "Brauchen Sie eine Tüte?",
+    "exampleTranslation": "Do you need a bag?",
+    "plural": "die Tüten"
+  },
+  {
+    "id": "de-shopping-11",
+    "language": "de",
+    "reference": "en",
+    "topic": "shopping",
+    "prompt": "anprobieren",
+    "translation": "to try on",
+    "example": "Kann ich die Schuhe anprobieren?",
+    "exampleTranslation": "Can I try on the shoes?"
+  },
+  {
+    "id": "de-shopping-12",
+    "language": "de",
+    "reference": "en",
+    "topic": "shopping",
+    "prompt": "passen",
+    "translation": "to fit",
+    "example": "Die Jacke passt mir gut.",
+    "exampleTranslation": "The jacket fits me well."
+  },
+  {
+    "id": "de-shopping-13",
+    "language": "de",
+    "reference": "en",
+    "topic": "shopping",
+    "prompt": "zu groß",
+    "translation": "too big",
+    "example": "Die Schuhe sind mir zu groß.",
+    "exampleTranslation": "The shoes are too big for me."
+  },
+  {
+    "id": "de-shopping-14",
+    "language": "de",
+    "reference": "en",
+    "topic": "shopping",
+    "prompt": "zu klein",
+    "translation": "too small",
+    "example": "Das T-Shirt ist eine Nummer zu klein.",
+    "exampleTranslation": "The T-shirt is one size too small."
+  },
+  {
+    "id": "de-shopping-15",
+    "language": "de",
+    "reference": "en",
+    "topic": "shopping",
+    "prompt": "Wie viel kostet das?",
+    "translation": "How much does this cost?",
+    "example": "Entschuldigung, wie viel kostet das?",
+    "exampleTranslation": "Excuse me, how much does this cost?"
+  },
+  {
+    "id": "de-shopping-16",
+    "language": "de",
+    "reference": "en",
+    "topic": "shopping",
+    "prompt": "Haben Sie …?",
+    "translation": "Do you have …?",
+    "example": "Haben Sie das auch in Blau?",
+    "exampleTranslation": "Do you have this in blue too?"
+  },
+  {
+    "id": "de-shopping-17",
+    "language": "de",
+    "reference": "en",
+    "topic": "shopping",
+    "prompt": "Ich suche …",
+    "translation": "I’m looking for …",
+    "example": "Ich suche eine warme Jacke.",
+    "exampleTranslation": "I’m looking for a warm jacket."
+  },
+  {
+    "id": "de-shopping-18",
+    "language": "de",
+    "reference": "en",
+    "topic": "shopping",
+    "prompt": "Das ist zu teuer.",
+    "translation": "That’s too expensive.",
+    "example": "Danke, aber das ist mir zu teuer.",
+    "exampleTranslation": "Thanks, but that’s too expensive for me."
+  },
+  {
+    "id": "de-shopping-19",
+    "language": "de",
+    "reference": "en",
+    "topic": "shopping",
+    "prompt": "im Angebot",
+    "translation": "on sale",
+    "example": "Diese Schuhe sind gerade im Angebot.",
+    "exampleTranslation": "These shoes are on sale right now."
+  },
+  {
+    "id": "de-shopping-20",
+    "language": "de",
+    "reference": "en",
+    "topic": "shopping",
+    "prompt": "Umtausch",
+    "translation": "exchange",
+    "example": "Ist ein Umtausch möglich?",
+    "exampleTranslation": "Is an exchange possible?",
+    "plural": "die Umtausche"
+  }
+]

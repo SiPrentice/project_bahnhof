@@ -1,0 +1,44 @@
+[
+  {
+    "id": "greetings",
+    "title": "Greetings & introductions",
+    "description": "Say hello, introduce yourself and keep a conversation going.",
+    "language": "de",
+    "reference": "en"
+  },
+  {
+    "id": "food-groceries",
+    "title": "Food & groceries",
+    "description": "Find everyday foods and quantities at the supermarket.",
+    "language": "de",
+    "reference": "en"
+  },
+  {
+    "id": "shopping",
+    "title": "Shopping",
+    "description": "Ask about prices, sizes and paying in shops.",
+    "language": "de",
+    "reference": "en"
+  },
+  {
+    "id": "restaurant-cafe",
+    "title": "Restaurants & cafés",
+    "description": "Order food, ask for the bill and handle common requests.",
+    "language": "de",
+    "reference": "en"
+  },
+  {
+    "id": "getting-around",
+    "title": "Getting around",
+    "description": "Use local transport, buy tickets and ask for directions.",
+    "language": "de",
+    "reference": "en"
+  },
+  {
+    "id": "daily-routine",
+    "title": "Daily routine & time",
+    "description": "Talk about the time, your schedule and everyday activities.",
+    "language": "de",
+    "reference": "en"
+  }
+]
