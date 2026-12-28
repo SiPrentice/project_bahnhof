@@ -29,7 +29,8 @@ class Catalog:
                 for item in json.loads(file.read_text(encoding="utf-8")):
                     if item["language"] != code or item["id"] in self.items:
                         raise ValueError(f"Invalid or duplicate item {item['id']}")
-                    self.items[item["id"]] = {**item, "type": file.stem}
+                    kind = "vocabulary" if file.stem in self.topics else file.stem
+                    self.items[item["id"]] = {**item, "type": kind}
 
     def content(self, language, reference, kind, topic=None):
         return [item for item in self.items.values()
