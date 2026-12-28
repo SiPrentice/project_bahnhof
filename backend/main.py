@@ -28,6 +28,7 @@ class SessionRequest(BaseModel):
     reference: str
     module: str
     items: list[str] = Field(min_length=1, max_length=10000)
+    topic: str | None = None
 
 
 class Answer(BaseModel):
@@ -69,9 +70,11 @@ def create_app(db_path: Path | None = None, content_path: Path = ROOT):
     def validate_session(s):
         validate_pair(s.language,s.reference)
         module = catalog.modules.get(s.module)
-        if not module or not catalog.available(module,s.language,s.reference):
+        if s.topic is not None and s.topic not in {t["id"] for t in catalog.available_topics(s.language,s.reference)}:
+            raise HTTPException(400,"Unknown topic for this language")
+        if not module or not catalog.available(module,s.language,s.reference,s.topic):
             raise HTTPException(400,"Module is unavailable for this language")
-        valid = {i["id"] for kind in module["requiredContentTypes"] for i in catalog.content(s.language,s.reference,kind)}
+        valid = {i["id"] for kind in module["requiredContentTypes"] for i in catalog.content(s.language,s.reference,kind,s.topic)}
         if len(set(s.items)) != len(s.items) or not set(s.items) <= valid:
             raise HTTPException(400,"Invalid or duplicate session items")
 
@@ -91,15 +94,22 @@ def create_app(db_path: Path | None = None, content_path: Path = ROOT):
     def languages():
         return {"languages":list(catalog.languages.values()),"references":catalog.references()}
 
+    @app.get("/api/topics")
+    def topics(language: str, reference: str = "en"):
+        validate_pair(language,reference)
+        return catalog.available_topics(language,reference)
+
     @app.get("/api/modules")
     def modules(language: str, reference: str = "en"):
         validate_pair(language,reference)
         return [{**m,"available":catalog.available(m,language,reference)} for m in catalog.modules.values()]
 
     @app.get("/api/content/{kind}")
-    def content(kind: str, language: str, reference: str = "en"):
+    def content(kind: str, language: str, reference: str = "en", topic: str | None = None):
         validate_pair(language,reference)
-        return catalog.content(language,reference,kind)
+        if topic is not None and topic not in {t["id"] for t in catalog.available_topics(language,reference)}:
+            raise HTTPException(400,"Unknown topic for this language")
+        return catalog.content(language,reference,kind,topic)
 
     @app.get("/api/settings")
     def settings():
@@ -114,7 +124,7 @@ def create_app(db_path: Path | None = None, content_path: Path = ROOT):
     @app.post("/api/sessions", status_code=201)
     def start(values: SessionRequest):
         validate_session(values)
-        return {"id":store.start(values.language,values.reference,values.module,values.items)}
+        return {"id":store.start(values.language,values.reference,values.module,values.items,values.topic)}
 
     @app.post("/api/sessions/{session}/answers")
     def answer(session: UUID, values: Answer):
@@ -127,9 +137,9 @@ def create_app(db_path: Path | None = None, content_path: Path = ROOT):
         return {"ok":True}
 
     @app.get("/api/progress")
-    def progress(language: str, reference: str = "en"):
+    def progress(language: str, reference: str = "en", topic: str | None = None):
         validate_pair(language,reference)
-        return store.progress(language,reference)
+        return store.progress(language,reference,topic)
 
     @app.get("/api/backup")
     def backup():
@@ -164,3 +174,4 @@ def create_app(db_path: Path | None = None, content_path: Path = ROOT):
         return {"ok":True}
 
     return app
+

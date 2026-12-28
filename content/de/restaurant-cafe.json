@@ -1,0 +1,212 @@
+[
+  {
+    "id": "de-restaurant-cafe-01",
+    "language": "de",
+    "reference": "en",
+    "topic": "restaurant-cafe",
+    "prompt": "die Speisekarte",
+    "translation": "menu",
+    "example": "Könnte ich bitte die Speisekarte haben?",
+    "exampleTranslation": "Could I have the menu, please?",
+    "plural": "die Speisekarten"
+  },
+  {
+    "id": "de-restaurant-cafe-02",
+    "language": "de",
+    "reference": "en",
+    "topic": "restaurant-cafe",
+    "prompt": "der Tisch",
+    "translation": "table",
+    "example": "Haben Sie einen Tisch für zwei?",
+    "exampleTranslation": "Do you have a table for two?",
+    "plural": "die Tische"
+  },
+  {
+    "id": "de-restaurant-cafe-03",
+    "language": "de",
+    "reference": "en",
+    "topic": "restaurant-cafe",
+    "prompt": "die Reservierung",
+    "translation": "reservation",
+    "example": "Ich habe eine Reservierung für sieben Uhr.",
+    "exampleTranslation": "I have a reservation for seven o’clock.",
+    "plural": "die Reservierungen"
+  },
+  {
+    "id": "de-restaurant-cafe-04",
+    "language": "de",
+    "reference": "en",
+    "topic": "restaurant-cafe",
+    "prompt": "die Vorspeise",
+    "translation": "starter",
+    "example": "Was gibt es heute als Vorspeise?",
+    "exampleTranslation": "What’s the starter today?",
+    "plural": "die Vorspeisen"
+  },
+  {
+    "id": "de-restaurant-cafe-05",
+    "language": "de",
+    "reference": "en",
+    "topic": "restaurant-cafe",
+    "prompt": "das Hauptgericht",
+    "translation": "main course",
+    "example": "Das Hauptgericht kommt gleich.",
+    "exampleTranslation": "The main course will be here shortly.",
+    "plural": "die Hauptgerichte"
+  },
+  {
+    "id": "de-restaurant-cafe-06",
+    "language": "de",
+    "reference": "en",
+    "topic": "restaurant-cafe",
+    "prompt": "der Nachtisch",
+    "translation": "dessert",
+    "example": "Möchten Sie noch einen Nachtisch?",
+    "exampleTranslation": "Would you like a dessert?",
+    "plural": "die Nachtische"
+  },
+  {
+    "id": "de-restaurant-cafe-07",
+    "language": "de",
+    "reference": "en",
+    "topic": "restaurant-cafe",
+    "prompt": "die Suppe",
+    "translation": "soup",
+    "example": "Die Suppe des Tages ist vegetarisch.",
+    "exampleTranslation": "The soup of the day is vegetarian.",
+    "plural": "die Suppen"
+  },
+  {
+    "id": "de-restaurant-cafe-08",
+    "language": "de",
+    "reference": "en",
+    "topic": "restaurant-cafe",
+    "prompt": "der Salat",
+    "translation": "salad",
+    "example": "Ich nehme einen Salat mit Käse.",
+    "exampleTranslation": "I’ll have a salad with cheese.",
+    "plural": "die Salate"
+  },
+  {
+    "id": "de-restaurant-cafe-09",
+    "language": "de",
+    "reference": "en",
+    "topic": "restaurant-cafe",
+    "prompt": "das Getränk",
+    "translation": "drink",
+    "example": "Was möchten Sie trinken?",
+    "exampleTranslation": "What would you like to drink?",
+    "plural": "die Getränke"
+  },
+  {
+    "id": "de-restaurant-cafe-10",
+    "language": "de",
+    "reference": "en",
+    "topic": "restaurant-cafe",
+    "prompt": "die Rechnung",
+    "translation": "bill",
+    "example": "Könnten wir bitte die Rechnung haben?",
+    "exampleTranslation": "Could we have the bill, please?",
+    "plural": "die Rechnungen"
+  },
+  {
+    "id": "de-restaurant-cafe-11",
+    "language": "de",
+    "reference": "en",
+    "topic": "restaurant-cafe",
+    "prompt": "Ich hätte gern …",
+    "translation": "I would like …",
+    "example": "Ich hätte gern einen Kaffee und ein Stück Kuchen.",
+    "exampleTranslation": "I’d like a coffee and a slice of cake."
+  },
+  {
+    "id": "de-restaurant-cafe-12",
+    "language": "de",
+    "reference": "en",
+    "topic": "restaurant-cafe",
+    "prompt": "Was empfehlen Sie?",
+    "translation": "What do you recommend?",
+    "example": "Was empfehlen Sie heute?",
+    "exampleTranslation": "What do you recommend today?"
+  },
+  {
+    "id": "de-restaurant-cafe-13",
+    "language": "de",
+    "reference": "en",
+    "topic": "restaurant-cafe",
+    "prompt": "ohne …",
+    "translation": "without …",
+    "example": "Den Salat bitte ohne Zwiebeln.",
+    "exampleTranslation": "The salad without onions, please."
+  },
+  {
+    "id": "de-restaurant-cafe-14",
+    "language": "de",
+    "reference": "en",
+    "topic": "restaurant-cafe",
+    "prompt": "vegetarisch",
+    "translation": "vegetarian",
+    "example": "Haben Sie ein vegetarisches Gericht?",
+    "exampleTranslation": "Do you have a vegetarian dish?"
+  },
+  {
+    "id": "de-restaurant-cafe-15",
+    "language": "de",
+    "reference": "en",
+    "topic": "restaurant-cafe",
+    "prompt": "Leitungswasser",
+    "translation": "tap water",
+    "example": "Könnte ich bitte Leitungswasser haben?",
+    "exampleTranslation": "Could I have tap water, please?"
+  },
+  {
+    "id": "de-restaurant-cafe-16",
+    "language": "de",
+    "reference": "en",
+    "topic": "restaurant-cafe",
+    "prompt": "zum Mitnehmen",
+    "translation": "to take away",
+    "example": "Einen Kaffee zum Mitnehmen, bitte.",
+    "exampleTranslation": "A coffee to take away, please."
+  },
+  {
+    "id": "de-restaurant-cafe-17",
+    "language": "de",
+    "reference": "en",
+    "topic": "restaurant-cafe",
+    "prompt": "zahlen",
+    "translation": "to pay",
+    "example": "Wir möchten gern zahlen.",
+    "exampleTranslation": "We would like to pay."
+  },
+  {
+    "id": "de-restaurant-cafe-18",
+    "language": "de",
+    "reference": "en",
+    "topic": "restaurant-cafe",
+    "prompt": "zusammen",
+    "translation": "together",
+    "example": "Zahlen wir zusammen oder getrennt?",
+    "exampleTranslation": "Are we paying together or separately?"
+  },
+  {
+    "id": "de-restaurant-cafe-19",
+    "language": "de",
+    "reference": "en",
+    "topic": "restaurant-cafe",
+    "prompt": "getrennt",
+    "translation": "separately",
+    "example": "Können wir getrennt zahlen?",
+    "exampleTranslation": "Can we pay separately?"
+  },
+  {
+    "id": "de-restaurant-cafe-20",
+    "language": "de",
+    "reference": "en",
+    "topic": "restaurant-cafe",
+    "prompt": "Stimmt so.",
+    "translation": "Keep the change.",
+    "example": "Hier sind zwanzig Euro. Stimmt so.",
+    "exampleTranslation": "Here are twenty euros. Keep the change."
+  }
+]

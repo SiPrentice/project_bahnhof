@@ -1,0 +1,215 @@
+[
+  {
+    "id": "de-getting-around-01",
+    "language": "de",
+    "reference": "en",
+    "topic": "getting-around",
+    "prompt": "der Bahnhof",
+    "translation": "train station",
+    "example": "Wo ist der Bahnhof?",
+    "exampleTranslation": "Where is the train station?",
+    "plural": "die Bahnhöfe"
+  },
+  {
+    "id": "de-getting-around-02",
+    "language": "de",
+    "reference": "en",
+    "topic": "getting-around",
+    "prompt": "die Haltestelle",
+    "translation": "stop",
+    "example": "Die Haltestelle ist gleich um die Ecke.",
+    "exampleTranslation": "The stop is just around the corner.",
+    "plural": "die Haltestellen"
+  },
+  {
+    "id": "de-getting-around-03",
+    "language": "de",
+    "reference": "en",
+    "topic": "getting-around",
+    "prompt": "der Zug",
+    "translation": "train",
+    "example": "Wann fährt der nächste Zug?",
+    "exampleTranslation": "When does the next train leave?",
+    "plural": "die Züge"
+  },
+  {
+    "id": "de-getting-around-04",
+    "language": "de",
+    "reference": "en",
+    "topic": "getting-around",
+    "prompt": "der Bus",
+    "translation": "bus",
+    "example": "Der Bus kommt in fünf Minuten.",
+    "exampleTranslation": "The bus arrives in five minutes.",
+    "plural": "die Busse"
+  },
+  {
+    "id": "de-getting-around-05",
+    "language": "de",
+    "reference": "en",
+    "topic": "getting-around",
+    "prompt": "die Straßenbahn",
+    "translation": "tram",
+    "example": "Welche Straßenbahn fährt zum Zentrum?",
+    "exampleTranslation": "Which tram goes to the centre?",
+    "plural": "die Straßenbahnen"
+  },
+  {
+    "id": "de-getting-around-06",
+    "language": "de",
+    "reference": "en",
+    "topic": "getting-around",
+    "prompt": "die U-Bahn",
+    "translation": "underground",
+    "example": "Wir nehmen die U-Bahn.",
+    "exampleTranslation": "We’ll take the underground.",
+    "plural": "die U-Bahnen"
+  },
+  {
+    "id": "de-getting-around-07",
+    "language": "de",
+    "reference": "en",
+    "topic": "getting-around",
+    "prompt": "das Ticket",
+    "translation": "ticket",
+    "example": "Wo kann ich ein Ticket kaufen?",
+    "exampleTranslation": "Where can I buy a ticket?",
+    "plural": "die Tickets"
+  },
+  {
+    "id": "de-getting-around-08",
+    "language": "de",
+    "reference": "en",
+    "topic": "getting-around",
+    "prompt": "die Fahrkarte",
+    "translation": "travel ticket",
+    "example": "Eine Fahrkarte nach Köln, bitte.",
+    "exampleTranslation": "One ticket to Cologne, please.",
+    "plural": "die Fahrkarten"
+  },
+  {
+    "id": "de-getting-around-09",
+    "language": "de",
+    "reference": "en",
+    "topic": "getting-around",
+    "prompt": "der Fahrplan",
+    "translation": "timetable",
+    "example": "Wo finde ich den Fahrplan?",
+    "exampleTranslation": "Where can I find the timetable?",
+    "plural": "die Fahrpläne"
+  },
+  {
+    "id": "de-getting-around-10",
+    "language": "de",
+    "reference": "en",
+    "topic": "getting-around",
+    "prompt": "der Anschluss",
+    "translation": "connection / transfer",
+    "example": "In Frankfurt habe ich zehn Minuten bis zum Anschluss.",
+    "exampleTranslation": "I have ten minutes to make my connection in Frankfurt.",
+    "plural": "die Anschlüsse"
+  },
+  {
+    "id": "de-getting-around-11",
+    "language": "de",
+    "reference": "en",
+    "topic": "getting-around",
+    "prompt": "die Richtung",
+    "translation": "direction",
+    "example": "Ist das die richtige Richtung zum Museum?",
+    "exampleTranslation": "Is this the right direction for the museum?",
+    "plural": "die Richtungen"
+  },
+  {
+    "id": "de-getting-around-12",
+    "language": "de",
+    "reference": "en",
+    "topic": "getting-around",
+    "prompt": "links",
+    "translation": "left",
+    "example": "Gehen Sie an der nächsten Straße links.",
+    "exampleTranslation": "Turn left at the next street."
+  },
+  {
+    "id": "de-getting-around-13",
+    "language": "de",
+    "reference": "en",
+    "topic": "getting-around",
+    "prompt": "rechts",
+    "translation": "right",
+    "example": "Die Apotheke ist rechts neben dem Café.",
+    "exampleTranslation": "The pharmacy is on the right next to the café."
+  },
+  {
+    "id": "de-getting-around-14",
+    "language": "de",
+    "reference": "en",
+    "topic": "getting-around",
+    "prompt": "geradeaus",
+    "translation": "straight ahead",
+    "example": "Gehen Sie hier einfach geradeaus.",
+    "exampleTranslation": "Just go straight ahead here."
+  },
+  {
+    "id": "de-getting-around-15",
+    "language": "de",
+    "reference": "en",
+    "topic": "getting-around",
+    "prompt": "aussteigen",
+    "translation": "to get off",
+    "example": "Wir müssen an der nächsten Haltestelle aussteigen.",
+    "exampleTranslation": "We need to get off at the next stop."
+  },
+  {
+    "id": "de-getting-around-16",
+    "language": "de",
+    "reference": "en",
+    "topic": "getting-around",
+    "prompt": "umsteigen",
+    "translation": "to change",
+    "example": "In Frankfurt müssen wir umsteigen.",
+    "exampleTranslation": "We have to change in Frankfurt."
+  },
+  {
+    "id": "de-getting-around-17",
+    "language": "de",
+    "reference": "en",
+    "topic": "getting-around",
+    "prompt": "Wie komme ich zu …?",
+    "translation": "How do I get to …?",
+    "example": "Wie komme ich zu Fuß zum Bahnhof?",
+    "exampleTranslation": "How do I get to the station on foot?"
+  },
+  {
+    "id": "de-getting-around-18",
+    "language": "de",
+    "reference": "en",
+    "topic": "getting-around",
+    "prompt": "Wann fährt … ab?",
+    "translation": "When does … leave?",
+    "example": "Wann fährt der nächste Bus ab?",
+    "exampleTranslation": "When does the next bus leave?"
+  },
+  {
+    "id": "de-getting-around-19",
+    "language": "de",
+    "reference": "en",
+    "topic": "getting-around",
+    "prompt": "die Verspätung",
+    "translation": "delay",
+    "example": "Der Zug hat zehn Minuten Verspätung.",
+    "exampleTranslation": "The train is delayed by ten minutes.",
+    "plural": "die Verspätungen"
+  },
+  {
+    "id": "de-getting-around-20",
+    "language": "de",
+    "reference": "en",
+    "topic": "getting-around",
+    "prompt": "der Ausgang",
+    "translation": "exit",
+    "example": "Wo ist der Ausgang?",
+    "exampleTranslation": "Where is the exit?",
+    "plural": "die Ausgänge"
+  }
+]

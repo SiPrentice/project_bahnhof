@@ -12,7 +12,7 @@ class Store:
         path.parent.mkdir(parents=True, exist_ok=True)
         with self.connect() as db:
             version = db.execute("PRAGMA user_version").fetchone()[0]
-            if version > 1:
+            if version > 2:
                 raise RuntimeError("Database was created by a newer Bahnhof version")
             if version == 0:
                 db.executescript("""
@@ -32,6 +32,9 @@ class Store:
                     PRAGMA user_version = 1;
                     COMMIT;
                 """)
+                version = 1
+            if version == 1:
+                db.executescript("BEGIN; ALTER TABLE sessions ADD COLUMN topic TEXT; PRAGMA user_version = 2; COMMIT;")
 
     @contextmanager
     def connect(self):
@@ -53,11 +56,11 @@ class Store:
             db.executemany("INSERT INTO settings VALUES (?,?) ON CONFLICT(key) DO UPDATE SET value=excluded.value",
                            [(k, json.dumps(v)) for k,v in values.items()])
 
-    def start(self, language, reference, module, items):
+    def start(self, language, reference, module, items, topic=None):
         session = str(uuid4())
         with self.connect() as db:
-            db.execute("INSERT INTO sessions(id,language,reference,module,items) VALUES (?,?,?,?,?)",
-                       (session,language,reference,module,json.dumps(items)))
+            db.execute("INSERT INTO sessions(id,language,reference,module,items,topic) VALUES (?,?,?,?,?,?)",
+                       (session,language,reference,module,json.dumps(items),topic))
         return session
 
     def answer(self, session, item, known):
@@ -88,21 +91,22 @@ class Store:
                 raise ValueError("Not all items have been answered")
             db.execute("UPDATE sessions SET completed=COALESCE(completed,strftime('%Y-%m-%dT%H:%M:%fZ','now')) WHERE id=?", (session,))
 
-    def progress(self, language, reference):
+    def progress(self, language, reference, topic=None):
         with self.connect() as db:
             stats = [dict(r) for r in db.execute("""
                 SELECT s.module,COUNT(DISTINCT CASE WHEN s.completed IS NOT NULL THEN s.id END) sessions,
                        COUNT(a.item_id) reviewed,COALESCE(SUM(a.known),0) known,
-                       COUNT(DISTINCT a.item_id) unique_items
+                       COUNT(DISTINCT a.item_id) unique_items,s.topic
                 FROM sessions s LEFT JOIN answers a ON s.id=a.session_id
-                WHERE s.language=? AND s.reference=? GROUP BY s.module
-            """, (language,reference))]
+                WHERE s.language=? AND s.reference=? AND (? IS NULL OR s.topic=?)
+                GROUP BY s.module,s.topic
+            """, (language,reference,topic,topic))]
             recent = [dict(r) for r in db.execute("""
-                SELECT s.id,s.module,s.completed,COUNT(a.item_id) reviewed,COALESCE(SUM(a.known),0) known
+                SELECT s.id,s.module,s.topic,s.completed,COUNT(a.item_id) reviewed,COALESCE(SUM(a.known),0) known
                 FROM sessions s LEFT JOIN answers a ON s.id=a.session_id
-                WHERE s.language=? AND s.reference=? AND s.completed IS NOT NULL
+                WHERE s.language=? AND s.reference=? AND (? IS NULL OR s.topic=?) AND s.completed IS NOT NULL
                 GROUP BY s.id ORDER BY s.completed DESC LIMIT 5
-            """, (language,reference))]
+            """, (language,reference,topic,topic))]
             return {"modules":stats,"recent":recent}
 
     def export(self):
@@ -121,6 +125,7 @@ class Store:
             db.execute("DELETE FROM sessions")
             db.execute("DELETE FROM settings")
             db.executemany("INSERT INTO settings VALUES (?,?)", [(k,json.dumps(v)) for k,v in backup["settings"].items()])
-            db.executemany("INSERT INTO sessions VALUES (?,?,?,?,?,?,?)",
-                           [(s["id"],s["language"],s["reference"],s["module"],json.dumps(s["items"]),s["started"],s["completed"]) for s in backup["sessions"]])
+            db.executemany("INSERT INTO sessions(id,language,reference,module,items,started,completed,topic) VALUES (?,?,?,?,?,?,?,?)",
+                           [(s["id"],s["language"],s["reference"],s["module"],json.dumps(s["items"]),s["started"],s["completed"],s.get("topic")) for s in backup["sessions"]])
             db.executemany("INSERT INTO answers VALUES (?,?,?)", [(a["session_id"],a["item_id"],a["known"]) for a in backup["answers"]])
+

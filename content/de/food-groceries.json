@@ -1,0 +1,217 @@
+[
+  {
+    "id": "de-food-groceries-01",
+    "language": "de",
+    "reference": "en",
+    "topic": "food-groceries",
+    "prompt": "der Apfel",
+    "translation": "apple",
+    "example": "Ich kaufe drei Äpfel.",
+    "exampleTranslation": "I’m buying three apples.",
+    "plural": "die Äpfel"
+  },
+  {
+    "id": "de-food-groceries-02",
+    "language": "de",
+    "reference": "en",
+    "topic": "food-groceries",
+    "prompt": "die Banane",
+    "translation": "banana",
+    "example": "Die Bananen sind reif.",
+    "exampleTranslation": "The bananas are ripe.",
+    "plural": "die Bananen"
+  },
+  {
+    "id": "de-food-groceries-03",
+    "language": "de",
+    "reference": "en",
+    "topic": "food-groceries",
+    "prompt": "das Brot",
+    "translation": "bread",
+    "example": "Wir brauchen noch ein Brot.",
+    "exampleTranslation": "We still need a loaf of bread.",
+    "plural": "die Brote"
+  },
+  {
+    "id": "de-food-groceries-04",
+    "language": "de",
+    "reference": "en",
+    "topic": "food-groceries",
+    "prompt": "das Brötchen",
+    "translation": "bread roll",
+    "example": "Möchtest du ein Brötchen?",
+    "exampleTranslation": "Would you like a bread roll?",
+    "plural": "die Brötchen"
+  },
+  {
+    "id": "de-food-groceries-05",
+    "language": "de",
+    "reference": "en",
+    "topic": "food-groceries",
+    "prompt": "die Milch",
+    "translation": "milk",
+    "example": "Die Milch steht im Kühlschrank.",
+    "exampleTranslation": "The milk is in the fridge."
+  },
+  {
+    "id": "de-food-groceries-06",
+    "language": "de",
+    "reference": "en",
+    "topic": "food-groceries",
+    "prompt": "der Käse",
+    "translation": "cheese",
+    "example": "Welchen Käse möchten Sie?",
+    "exampleTranslation": "Which cheese would you like?",
+    "plural": "die Käse"
+  },
+  {
+    "id": "de-food-groceries-07",
+    "language": "de",
+    "reference": "en",
+    "topic": "food-groceries",
+    "prompt": "das Ei",
+    "translation": "egg",
+    "example": "Ich nehme sechs Eier.",
+    "exampleTranslation": "I’ll take six eggs.",
+    "plural": "die Eier"
+  },
+  {
+    "id": "de-food-groceries-08",
+    "language": "de",
+    "reference": "en",
+    "topic": "food-groceries",
+    "prompt": "die Tomate",
+    "translation": "tomato",
+    "example": "Die Tomaten sind heute im Angebot.",
+    "exampleTranslation": "The tomatoes are on special today.",
+    "plural": "die Tomaten"
+  },
+  {
+    "id": "de-food-groceries-09",
+    "language": "de",
+    "reference": "en",
+    "topic": "food-groceries",
+    "prompt": "die Kartoffel",
+    "translation": "potato",
+    "example": "Wir brauchen ein Kilo Kartoffeln.",
+    "exampleTranslation": "We need a kilo of potatoes.",
+    "plural": "die Kartoffeln"
+  },
+  {
+    "id": "de-food-groceries-10",
+    "language": "de",
+    "reference": "en",
+    "topic": "food-groceries",
+    "prompt": "das Wasser",
+    "translation": "water",
+    "example": "Ist das Wasser still oder mit Kohlensäure?",
+    "exampleTranslation": "Is the water still or sparkling?"
+  },
+  {
+    "id": "de-food-groceries-11",
+    "language": "de",
+    "reference": "en",
+    "topic": "food-groceries",
+    "prompt": "der Kaffee",
+    "translation": "coffee",
+    "example": "Eine Packung Kaffee, bitte.",
+    "exampleTranslation": "A packet of coffee, please.",
+    "plural": "die Kaffees"
+  },
+  {
+    "id": "de-food-groceries-12",
+    "language": "de",
+    "reference": "en",
+    "topic": "food-groceries",
+    "prompt": "der Tee",
+    "translation": "tea",
+    "example": "Der Tee ist im Angebot.",
+    "exampleTranslation": "The tea is on special.",
+    "plural": "die Tees"
+  },
+  {
+    "id": "de-food-groceries-13",
+    "language": "de",
+    "reference": "en",
+    "topic": "food-groceries",
+    "prompt": "der Reis",
+    "translation": "rice",
+    "example": "Eine Packung Reis kostet zwei Euro.",
+    "exampleTranslation": "A packet of rice costs two euros."
+  },
+  {
+    "id": "de-food-groceries-14",
+    "language": "de",
+    "reference": "en",
+    "topic": "food-groceries",
+    "prompt": "die Nudeln",
+    "translation": "pasta",
+    "example": "Die Nudeln sind im Regal links.",
+    "exampleTranslation": "The pasta is on the shelf on the left."
+  },
+  {
+    "id": "de-food-groceries-15",
+    "language": "de",
+    "reference": "en",
+    "topic": "food-groceries",
+    "prompt": "das Hähnchen",
+    "translation": "chicken",
+    "example": "Das Hähnchen ist frisch.",
+    "exampleTranslation": "The chicken is fresh.",
+    "plural": "die Hähnchen"
+  },
+  {
+    "id": "de-food-groceries-16",
+    "language": "de",
+    "reference": "en",
+    "topic": "food-groceries",
+    "prompt": "die Zwiebel",
+    "translation": "onion",
+    "example": "Für die Suppe brauche ich eine Zwiebel.",
+    "exampleTranslation": "I need an onion for the soup.",
+    "plural": "die Zwiebeln"
+  },
+  {
+    "id": "de-food-groceries-17",
+    "language": "de",
+    "reference": "en",
+    "topic": "food-groceries",
+    "prompt": "die Gurke",
+    "translation": "cucumber",
+    "example": "Eine Gurke und zwei Tomaten, bitte.",
+    "exampleTranslation": "One cucumber and two tomatoes, please.",
+    "plural": "die Gurken"
+  },
+  {
+    "id": "de-food-groceries-18",
+    "language": "de",
+    "reference": "en",
+    "topic": "food-groceries",
+    "prompt": "das Mehl",
+    "translation": "flour",
+    "example": "Wo finde ich das Mehl?",
+    "exampleTranslation": "Where can I find the flour?"
+  },
+  {
+    "id": "de-food-groceries-19",
+    "language": "de",
+    "reference": "en",
+    "topic": "food-groceries",
+    "prompt": "die Packung",
+    "translation": "packet",
+    "example": "Wie viel kostet diese Packung?",
+    "exampleTranslation": "How much does this packet cost?",
+    "plural": "die Packungen"
+  },
+  {
+    "id": "de-food-groceries-20",
+    "language": "de",
+    "reference": "en",
+    "topic": "food-groceries",
+    "prompt": "das Kilo",
+    "translation": "kilo",
+    "example": "Ein Kilo Äpfel, bitte.",
+    "exampleTranslation": "A kilo of apples, please.",
+    "plural": "die Kilo"
+  }
+]

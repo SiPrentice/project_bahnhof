@@ -1,0 +1,202 @@
+[
+  {
+    "id": "de-greetings-01",
+    "language": "de",
+    "reference": "en",
+    "topic": "greetings",
+    "prompt": "Hallo!",
+    "translation": "Hello!",
+    "example": "Hallo, wie geht’s?",
+    "exampleTranslation": "Hello, how are you?"
+  },
+  {
+    "id": "de-greetings-02",
+    "language": "de",
+    "reference": "en",
+    "topic": "greetings",
+    "prompt": "Guten Morgen!",
+    "translation": "Good morning!",
+    "example": "Guten Morgen, Frau Müller!",
+    "exampleTranslation": "Good morning, Ms Müller!"
+  },
+  {
+    "id": "de-greetings-03",
+    "language": "de",
+    "reference": "en",
+    "topic": "greetings",
+    "prompt": "Guten Tag!",
+    "translation": "Good afternoon!",
+    "example": "Guten Tag, kann ich Ihnen helfen?",
+    "exampleTranslation": "Good afternoon, can I help you?"
+  },
+  {
+    "id": "de-greetings-04",
+    "language": "de",
+    "reference": "en",
+    "topic": "greetings",
+    "prompt": "Guten Abend!",
+    "translation": "Good evening!",
+    "example": "Guten Abend und willkommen!",
+    "exampleTranslation": "Good evening and welcome!"
+  },
+  {
+    "id": "de-greetings-05",
+    "language": "de",
+    "reference": "en",
+    "topic": "greetings",
+    "prompt": "Tschüss!",
+    "translation": "Bye!",
+    "example": "Tschüss, bis morgen!",
+    "exampleTranslation": "Bye, see you tomorrow!"
+  },
+  {
+    "id": "de-greetings-06",
+    "language": "de",
+    "reference": "en",
+    "topic": "greetings",
+    "prompt": "Auf Wiedersehen!",
+    "translation": "Goodbye!",
+    "example": "Auf Wiedersehen und einen schönen Tag!",
+    "exampleTranslation": "Goodbye and have a nice day!"
+  },
+  {
+    "id": "de-greetings-07",
+    "language": "de",
+    "reference": "en",
+    "topic": "greetings",
+    "prompt": "Bis später!",
+    "translation": "See you later!",
+    "example": "Ich muss los. Bis später!",
+    "exampleTranslation": "I have to go. See you later!"
+  },
+  {
+    "id": "de-greetings-08",
+    "language": "de",
+    "reference": "en",
+    "topic": "greetings",
+    "prompt": "Wie heißt du?",
+    "translation": "What’s your name?",
+    "example": "Hallo! Wie heißt du?",
+    "exampleTranslation": "Hello! What’s your name?"
+  },
+  {
+    "id": "de-greetings-09",
+    "language": "de",
+    "reference": "en",
+    "topic": "greetings",
+    "prompt": "Ich heiße …",
+    "translation": "My name is …",
+    "example": "Ich heiße Anna. Und du?",
+    "exampleTranslation": "My name is Anna. And you?"
+  },
+  {
+    "id": "de-greetings-10",
+    "language": "de",
+    "reference": "en",
+    "topic": "greetings",
+    "prompt": "Woher kommst du?",
+    "translation": "Where are you from?",
+    "example": "Woher kommst du? Aus Berlin?",
+    "exampleTranslation": "Where are you from? Berlin?"
+  },
+  {
+    "id": "de-greetings-11",
+    "language": "de",
+    "reference": "en",
+    "topic": "greetings",
+    "prompt": "Ich komme aus …",
+    "translation": "I’m from …",
+    "example": "Ich komme aus der Schweiz.",
+    "exampleTranslation": "I’m from Switzerland."
+  },
+  {
+    "id": "de-greetings-12",
+    "language": "de",
+    "reference": "en",
+    "topic": "greetings",
+    "prompt": "Freut mich.",
+    "translation": "Nice to meet you.",
+    "example": "Freut mich, dich kennenzulernen.",
+    "exampleTranslation": "Nice to meet you."
+  },
+  {
+    "id": "de-greetings-13",
+    "language": "de",
+    "reference": "en",
+    "topic": "greetings",
+    "prompt": "Wie geht es Ihnen?",
+    "translation": "How are you?",
+    "example": "Guten Tag, Herr Weber. Wie geht es Ihnen?",
+    "exampleTranslation": "Good afternoon, Mr Weber. How are you?"
+  },
+  {
+    "id": "de-greetings-14",
+    "language": "de",
+    "reference": "en",
+    "topic": "greetings",
+    "prompt": "Danke, gut.",
+    "translation": "Fine, thanks.",
+    "example": "Danke, gut. Und Ihnen?",
+    "exampleTranslation": "Fine, thanks. And you?"
+  },
+  {
+    "id": "de-greetings-15",
+    "language": "de",
+    "reference": "en",
+    "topic": "greetings",
+    "prompt": "Entschuldigung.",
+    "translation": "Excuse me. / Sorry.",
+    "example": "Entschuldigung, ist hier noch frei?",
+    "exampleTranslation": "Excuse me, is this seat free?"
+  },
+  {
+    "id": "de-greetings-16",
+    "language": "de",
+    "reference": "en",
+    "topic": "greetings",
+    "prompt": "Bitte.",
+    "translation": "Please. / You’re welcome.",
+    "example": "Ein Wasser, bitte.",
+    "exampleTranslation": "A water, please."
+  },
+  {
+    "id": "de-greetings-17",
+    "language": "de",
+    "reference": "en",
+    "topic": "greetings",
+    "prompt": "Danke schön.",
+    "translation": "Thank you very much.",
+    "example": "Danke schön für Ihre Hilfe.",
+    "exampleTranslation": "Thank you very much for your help."
+  },
+  {
+    "id": "de-greetings-18",
+    "language": "de",
+    "reference": "en",
+    "topic": "greetings",
+    "prompt": "Sprechen Sie Englisch?",
+    "translation": "Do you speak English?",
+    "example": "Entschuldigung, sprechen Sie Englisch?",
+    "exampleTranslation": "Excuse me, do you speak English?"
+  },
+  {
+    "id": "de-greetings-19",
+    "language": "de",
+    "reference": "en",
+    "topic": "greetings",
+    "prompt": "Ich verstehe nicht.",
+    "translation": "I don’t understand.",
+    "example": "Können Sie das wiederholen? Ich verstehe nicht.",
+    "exampleTranslation": "Could you repeat that? I don’t understand."
+  },
+  {
+    "id": "de-greetings-20",
+    "language": "de",
+    "reference": "en",
+    "topic": "greetings",
+    "prompt": "Können Sie das bitte wiederholen?",
+    "translation": "Could you repeat that, please?",
+    "example": "Können Sie das bitte wiederholen?",
+    "exampleTranslation": "Could you repeat that, please?"
+  }
+]

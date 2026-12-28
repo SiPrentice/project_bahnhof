@@ -45,7 +45,9 @@ p{color:var(--muted);line-height:1.6;margin:0 0 14px}
 progress{width:100%;height:8px;accent-color:#b52430;margin:10px 0}
 .flashcard{display:flex;width:100%;min-height:280px;flex-direction:column;gap:20px;margin:20px 0;padding:24px;background:var(--surface);border:1px solid var(--line);box-shadow:0 4px 14px #00000008}
 .flashcard strong{font-size:clamp(28px,5vw,44px);font-weight:750;overflow-wrap:anywhere}
+.example{display:grid;gap:4px;max-width:100%;font-size:15px;line-height:1.45}
 .actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
 .summary{text-align:center;margin-top:30px;padding:35px}.score{font-size:64px;letter-spacing:-2px;font-weight:800}.score span{font-size:31px;color:var(--muted)}
 .error,.notice{border:1px solid var(--line);border-radius:6px;padding:12px;background:var(--surface);color:var(--accent)}.notice{color:var(--ink)}
 @media(max-width:760px){.app{grid-template-columns:1fr;grid-template-rows:64px auto 1fr}.app.collapsed{grid-template-columns:1fr}.app aside{border-right:none;border-bottom:1px solid var(--line);padding:6px 10px}.app.collapsed aside{display:none}nav{flex-direction:row;overflow:auto}nav a{padding:8px;gap:4px;font-size:12px}nav a span:first-child{width:auto;font-size:16px}.local,.language-select>span{display:none}header{padding:0 14px;gap:8px}main{padding:28px 16px}.stats{gap:8px}.stat{padding:12px;min-height:100px}.stat strong{font-size:28px}.stat span{font-size:11px}.brand{font-size:16px}.panel{padding:17px}.flashcard{min-height:230px}.session-label{flex-wrap:wrap}}
+
